@@ -1,5 +1,3 @@
-# DESCRIZIONE DEL PROCESSO DI SVILUPPO
-
 Per lo sviluppo del nostro software abbiamo adottato SCRUM, seguendo i principi e le metodologie previste dal framework.
 Il team di sviluppo è composto da 4 membri tra i quali uno Scrum Master. Il processo di sviluppo si articola in tre fasi:
 1.	Una fase iniziale di pianificazione degli obiettivi generali e di scelta dell’architettura.
