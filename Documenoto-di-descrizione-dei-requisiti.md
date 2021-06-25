@@ -1,5 +1,3 @@
-# **Documento di Descrizione dei Requisiti**
-
 ## **Descrizione degli obiettivi**
 Si vuole sviluppare un’applicazione web che gestisca le prenotazioni per le operazioni di carico e scarico all’interno di un magazzino. La necessità è quella di regolamentare l’accesso al magazzino, per garantire una maggiore efficienza del processo di movimentazione merci e aumentare il livello di sicurezza riducendo il numero di accessi contemporanei.
 
