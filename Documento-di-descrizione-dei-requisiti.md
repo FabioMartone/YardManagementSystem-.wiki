@@ -13,6 +13,7 @@ Il sistema deve permettere di identificare gli utenti attraverso delle credenzia
 
 Deve essere previsto un utente per il corriere che dovrà effettuare una richiesta di associazione ad un magazzino verso il quale vorrà prenotare le fasce orarie. Inoltre, il corriere potrà prenotarsi ad un qualsiasi ordine solo se in possesso della relativa chiave e potrà scegliere tra le varie fasce orarie disponibili. L’utente corriere deve avere la possibilità di verificare lo stato di tutte le prenotazioni effettuate, deve inoltre poter disdire una prenotazione. 
 Il sistema deve garantire al corriere che si presenta al deposito, l’assegnazione automatica di un’area (carico, scarico, sosta) in base alla disponibilità ed in base alla puntualità del trasportatore.
+Il sistema deve notificare le parti interessate in caso di modifica dello stato di un'ordine. In particolare, il gestore del magazzino viene notificato quando il corriere che si è prenotato per un suo ordine ha annullato la prenotazione. Viceversa, un corriere viene notificato quando un gestore del magazzino annulla l'ordine inserito. 
 Il sistema deve risultare semplice da utilizzare. Si richiede che possa essere utilizzato sia su mobile che su personal computer. É previsto che l’applicazione possa comunicare con sistemi esterni. La risposta del sistema deve essere tempestiva per non causare rallentamenti in fase di associazione area-vettore. Il sistema deve garantire che i dati sensibili non siano condivisi tra diversi utenti.
 
 ## **Vincoli**
