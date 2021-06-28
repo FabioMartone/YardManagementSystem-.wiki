@@ -1,7 +1,7 @@
 | Storia | Stima | Priorità |
 | --- | --- | --- |
 | Come Gestore voglio registrarmi al portale | 1 | 1 |
-| Come Gestore voglio poter accettare l'associazione di un vettore al magazzino | 2 | 5 |	
+| Come Gestore voglio poter gestire l'associazione di un vettore al magazzino | 2 | 5 |	
 | Come Gestore voglio poter gestire i miei ordini | 3 | 3 |	
 | Come Gestore voglio poter visualizzare il calendario delle prenotazioni | 1 | 9 |		
 | Come Gestore voglio visualizzare lo stato delle prenotazioni | 1 | 10 |		
