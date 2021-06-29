@@ -6,4 +6,4 @@
 
 [Storie utente](https://github.com/FabioMartone/YardManagementSystem-/wiki/Storie-utente)
 
-[Diagrammi](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione)
+[Diagrammi](https://github.com/FabioMartone/YardManagementSystem-/wiki/Documentazione)
