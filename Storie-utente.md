@@ -5,7 +5,7 @@
 | Come Gestore voglio poter gestire i miei ordini | 3 | 3 |	
 | Come Gestore voglio poter visualizzare il calendario degli ordini | 1 | 9 |		
 | Come Gestore voglio visualizzare lo stato degli ordini | 1 | 11 |		
-| Come Gestore voglio specificare gli orari disponibili delle aree di carico/scarico o sosta | 1 | 6 |
+| Come Gestore voglio specificare gli orari disponibili | 1 | 6 |
 | Come Gestore voglio poter calcolare delle statistiche relative ai movimenti di magazzino | 1 | 13 |		
 | Come Corriere voglio potermi registrare alla piattaforma | 1 | 2 |		
 | Come Corriere voglio poter gestire l'associazione ad un magazzino | 2 | 4 |
