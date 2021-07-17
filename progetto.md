@@ -4,4 +4,4 @@
 
 [Diagrammi di attività](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/attività)
 
-[Diagramma dei Package](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/package)
+[Diagramma dei package](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/package)
