@@ -1,3 +1,3 @@
-[Diagramma di analisi](https://github.com/FabioMartone/YardManagementSystem-/wiki/analisi)
+[Diagrammi di analisi](https://github.com/FabioMartone/YardManagementSystem-/wiki/analisi)
 
-[Diagramma di progetto](https://github.com/FabioMartone/YardManagementSystem-/wiki/progetto)
+[Diagrammi di progetto](https://github.com/FabioMartone/YardManagementSystem-/wiki/progetto)
