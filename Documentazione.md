@@ -1,9 +1,3 @@
-[Diagramma dei casi d'uso](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/casi_d'uso)
+[Diagramma di analisi](https://github.com/FabioMartone/YardManagementSystem-/wiki/Documentazione/analisi)
 
-[Diagramma delle classi](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/classi)
-
-[Diagramma di contesto](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/contesto)
-
-[Diagramma di deploy](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/deploy)
-
-[Diagrammi di sequenza](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/sequenza)
+[Diagramma di progetto](https://github.com/FabioMartone/YardManagementSystem-/wiki/Documentazione/progetto)
