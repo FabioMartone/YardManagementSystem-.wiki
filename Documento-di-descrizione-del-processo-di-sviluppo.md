@@ -15,9 +15,8 @@ I tool utilizzati sono:
 5.	Github per la gestione della repository di progetto.
 
 Le pratiche agili utilizzate sono:
-1.	Utilizzo di grafici burn down per rappresentare graficamente il lavoro da svolgere rispetto al tempo.
-2.	Continuous Integration.
-3.	Pair Programming.
-4.	Sviluppo Iterativo.
-5.	Timeboxing.
+1.	Continuous Integration.
+2.	Pair Programming.
+3.	Sviluppo Iterativo.
+4.	Timeboxing.
 
