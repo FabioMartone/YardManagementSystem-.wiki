@@ -5,3 +5,5 @@
 [Diagrammi di attività](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/attività)
 
 [Diagramma dei package](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/package)
+
+[Modello ER](https://github.com/FabioMartone/YardManagementSystem-/tree/main/Documentazione/modelloER)
